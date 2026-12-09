@@ -1,0 +1,6 @@
+{
+  "name": "Atlas PDF",
+  "description": "Generate dark-blue visual study notes and directly rendered A4 PDFs with inline SVG diagrams from topics and reference documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

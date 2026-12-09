@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Atlas PDF</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_atlas">Visual Atlas</string>
+    <string name="tab_library">Library</string>
+    <string name="studio_title">Visual PDF Studio</string>
+    <string name="studio_subtitle">Dark Blue Pro A4 Notes · Inline SVG Diagrams · Direct PDF</string>
+    <string name="action_plan_first">Plan First</string>
+    <string name="action_generate_pdf">Generate Visual PDF</string>
+    <string name="action_attach_pdf">Attach PDF / Text</string>
+    <string name="action_attach_photo">Attach Photo</string>
+    <string name="action_render_pdf">Render A4 PDF</string>
+    <string name="action_save_pdf">Save PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_print_pdf">Print / System PDF</string>
+    <string name="action_export_html">Export HTML</string>
+    <string name="action_refine_visuals">Refine / Add Diagram</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_remove_attachment">Remove reference attachment</string>
+    <string name="cd_delete_document">Delete saved PDF document</string>
+</resources>
